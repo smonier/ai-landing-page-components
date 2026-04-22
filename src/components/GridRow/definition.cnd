@@ -1,0 +1,15 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<ailp = 'http://www.jahia.org/jahia/nt/ai-landing-page/1.0'>
+<ailpmix = 'http://www.jahia.org/jahia/mix/ai-landing-page/1.0'>
+
+//
+// ─── Grid Row ────────────────────────────────────────────────────────────────
+// Responsive row with 1 to 4 equal columns.
+// Each column is a droppable area that accepts any jmix:droppableContent.
+//
+[ailp:gridRow] > jnt:content, ailpmix:component, jmix:editorialContent
+ orderable
+ - columns (long) = '2' autocreated
+   < '1','2','3','4'
+ + * (jmix:droppableContent)

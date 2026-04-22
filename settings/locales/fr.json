@@ -1,0 +1,39 @@
+{
+  "ailp": {
+    "heroBanner": {
+      "noHeadline": "Aucun titre défini"
+    },
+    "gridRow": {
+      "emptyColumn": "Déposez du contenu ici"
+    },
+    "richText": {
+      "empty": "Aucun contenu"
+    },
+    "callToAction": {
+      "defaultLabel": "En savoir plus"
+    },
+    "testimonial": {
+      "empty": "Aucun contenu de témoignage"
+    },
+    "quote": {
+      "empty": "Aucun texte de citation"
+    },
+    "textImage": {
+      "noImage": "Aucune image sélectionnée"
+    },
+    "card": {
+      "empty": "Aucun contenu de carte"
+    },
+    "landingPageClassic": {
+      "heroAreaLabel": "Hero",
+      "sectionsAreaLabel": "Sections de la page",
+      "ctaBannerAreaLabel": "Bandeau CTA"
+    },
+    "landingPageSplit": {
+      "heroContentAreaLabel": "Contenu héro",
+      "heroSideAreaLabel": "Panneau latéral héro",
+      "bodyContentAreaLabel": "Contenu principal",
+      "ctaBannerAreaLabel": "Bandeau CTA"
+    }
+  }
+}

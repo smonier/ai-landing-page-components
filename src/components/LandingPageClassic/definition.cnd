@@ -1,0 +1,13 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<ailp = 'http://www.jahia.org/jahia/nt/ai-landing-page/1.0'>
+<ailpmix = 'http://www.jahia.org/jahia/mix/ai-landing-page/1.0'>
+
+//
+// ─── Landing Page — Classic ──────────────────────────────────────────────────
+// Full-width top-to-bottom landing page layout with three droppable areas:
+//   · hero       — full-width banner at the top (typically one HeroBanner)
+//   · sections   — stacked content blocks (TextImage, GridRow, Testimonial, Quote…)
+//   · ctaBanner  — full-width call-to-action band at the bottom
+//
+[ailp:landingPageClassic] > jnt:content, ailpmix:component, jmix:editorialContent

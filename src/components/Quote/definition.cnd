@@ -1,0 +1,17 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<ailp = 'http://www.jahia.org/jahia/nt/ai-landing-page/1.0'>
+<ailpmix = 'http://www.jahia.org/jahia/mix/ai-landing-page/1.0'>
+
+//
+// ─── Quote ───────────────────────────────────────────────────────────────────
+// Styled blockquote with text, optional attribution, and a visual variant:
+//   block    — accented left border
+//   pull     — large decorative pull quote
+//   centered — clean centred presentation
+//
+[ailp:quote] > jnt:content, ailpmix:component, jmix:editorialContent
+ - text (string) i18n mandatory
+ - attribution (string) i18n
+ - variant (string) = 'block' autocreated
+   < 'block','pull','centered'

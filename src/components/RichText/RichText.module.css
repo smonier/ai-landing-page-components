@@ -1,0 +1,102 @@
+.richText {
+  padding: 2.5rem 3rem;
+  line-height: 1.8;
+  color: #1e293b;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.06),
+    0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.richText h1,
+.richText h2,
+.richText h3,
+.richText h4,
+.richText h5,
+.richText h6 {
+  line-height: 1.25;
+  margin: 1.75em 0 0.6em;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.01em;
+}
+
+.richText h1:first-child,
+.richText h2:first-child,
+.richText h3:first-child {
+  margin-top: 0;
+}
+
+.richText h1 {
+  font-size: 2.2rem;
+}
+.richText h2 {
+  font-size: 1.75rem;
+}
+.richText h3 {
+  font-size: 1.4rem;
+}
+.richText h4 {
+  font-size: 1.15rem;
+}
+
+.richText p {
+  margin: 0 0 1.1em;
+  color: #475569;
+}
+
+.richText a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+}
+
+.richText a:hover {
+  color: #1d4ed8;
+}
+
+.richText ul,
+.richText ol {
+  margin: 0 0 1.1em 1.5rem;
+  color: #475569;
+}
+
+.richText li {
+  margin-bottom: 0.4em;
+}
+
+.richText blockquote {
+  border-left: 4px solid #2563eb;
+  background: #eff6ff;
+  padding: 0.75em 1.25em;
+  margin: 1.5em 0;
+  border-radius: 0 8px 8px 0;
+  color: #1e3a8a;
+  font-style: italic;
+}
+
+.richText img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.richText strong {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.richText hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 2em 0;
+}
+
+@media (max-width: 640px) {
+  .richText {
+    padding: 1.75rem 1.5rem;
+  }
+}

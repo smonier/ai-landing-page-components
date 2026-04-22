@@ -1,0 +1,20 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<ailp = 'http://www.jahia.org/jahia/nt/ai-landing-page/1.0'>
+<ailpmix = 'http://www.jahia.org/jahia/mix/ai-landing-page/1.0'>
+
+//
+// ─── Text + Image ────────────────────────────────────────────────────────────
+// Side-by-side block with a rich text column and an image column.
+// The image can be positioned on the left or the right of the text.
+// Optional CTA buttons can be added as child nodes.
+//
+[ailp:textImage] > jnt:content, ailpmix:component, jmix:editorialContent
+ orderable
+ - title (string) i18n
+ - text (string, richtext) i18n
+ - image (weakreference, picker[type='image']) < 'jmix:image'
+ - imageAltText (string) i18n
+ - imagePosition (string) = 'right' autocreated
+   < 'left','right'
+ + * (ailp:callToAction) = ailp:callToAction

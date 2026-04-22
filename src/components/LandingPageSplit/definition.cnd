@@ -1,0 +1,15 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<ailp = 'http://www.jahia.org/jahia/nt/ai-landing-page/1.0'>
+<ailpmix = 'http://www.jahia.org/jahia/mix/ai-landing-page/1.0'>
+
+//
+// ─── Landing Page — Split ────────────────────────────────────────────────────
+// Asymmetric landing page with a 60/40 split hero panel, a full-width body
+// content area, and a closing CTA band.
+//   · heroContent  — left (60 %) panel: HeroBanner or RichText
+//   · heroSide     — right (40 %) dark panel: Testimonial, Quote, CallToAction
+//   · bodyContent  — full-width stacked content below the split hero
+//   · ctaBanner    — full-width call-to-action band at the bottom
+//
+[ailp:landingPageSplit] > jnt:content, ailpmix:component, jmix:editorialContent

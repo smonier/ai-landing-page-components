@@ -1,0 +1,8 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<ailp = 'http://www.jahia.org/jahia/nt/ai-landing-page/1.0'>
+<ailpmix = 'http://www.jahia.org/jahia/mix/ai-landing-page/1.0'>
+
+// This mixin creates a category to regroup AI Landing Page types in the content type selector UI.
+// Apply it to any droppable component definition you want to appear in this category.
+[ailpmix:component] > jmix:droppableContent, jmix:accessControllableContent mixin

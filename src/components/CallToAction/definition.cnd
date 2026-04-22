@@ -1,0 +1,16 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<ailp = 'http://www.jahia.org/jahia/nt/ai-landing-page/1.0'>
+
+//
+// ─── Call To Action ──────────────────────────────────────────────────────────
+// Button component with label, URL, link target, and style variant.
+// Designed as a child of ailp:heroBanner; not independently droppable.
+//
+[ailp:callToAction] > jnt:content, jmix:editorialContent
+ - label (string) i18n mandatory
+ - url (string) i18n mandatory
+ - target (string) = '_self' autocreated
+   < '_self','_blank','_parent','_top'
+ - styleVariant (string) = 'primary' autocreated
+   < 'primary','secondary','ghost'

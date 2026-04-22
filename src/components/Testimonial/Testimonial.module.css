@@ -1,0 +1,104 @@
+.testimonial {
+  margin: 0;
+  padding: 2.25rem 2.5rem;
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.05),
+    0 8px 24px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  position: relative;
+  overflow: hidden;
+  transition:
+    box-shadow 0.25s ease,
+    transform 0.2s ease;
+}
+
+.testimonial:hover {
+  box-shadow:
+    0 4px 16px rgba(0, 0, 0, 0.07),
+    0 16px 40px rgba(0, 0, 0, 0.09);
+  transform: translateY(-4px);
+}
+
+/* Top accent stripe */
+.testimonial::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+}
+
+/* Large decorative opening quote */
+.testimonial::after {
+  content: "\201C";
+  position: absolute;
+  top: 1rem;
+  right: 1.75rem;
+  font-size: 7rem;
+  line-height: 1;
+  color: #eff6ff;
+  font-family: Georgia, serif;
+  pointer-events: none;
+  user-select: none;
+}
+
+.quote {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: #334155;
+  font-style: italic;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 3px solid #eff6ff;
+  box-shadow: 0 0 0 2px #2563eb22;
+}
+
+.authorMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.authorName {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #0f172a;
+  letter-spacing: 0.01em;
+}
+
+.authorDetail {
+  font-size: 0.82rem;
+  color: #64748b;
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 640px) {
+  .testimonial {
+    padding: 2rem 1.75rem;
+  }
+}

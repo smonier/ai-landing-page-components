@@ -1,0 +1,17 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<ailp = 'http://www.jahia.org/jahia/nt/ai-landing-page/1.0'>
+<ailpmix = 'http://www.jahia.org/jahia/mix/ai-landing-page/1.0'>
+
+//
+// ─── Hero Banner ─────────────────────────────────────────────────────────────
+// Full-width hero section with headline, sub-headline, background image,
+// and optional call-to-action buttons.
+//
+[ailp:heroBanner] > jnt:content, ailpmix:component, jmix:editorialContent
+ orderable
+ - headline (string) i18n
+ - subheadline (string) i18n
+ - backgroundImage (weakreference, picker[type='image']) < 'jmix:image'
+ - backgroundImageAltText (string) i18n
+ + * (ailp:callToAction) = ailp:callToAction

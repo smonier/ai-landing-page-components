@@ -1,0 +1,11 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<ailp = 'http://www.jahia.org/jahia/nt/ai-landing-page/1.0'>
+<ailpmix = 'http://www.jahia.org/jahia/mix/ai-landing-page/1.0'>
+
+//
+// ─── Rich Text ───────────────────────────────────────────────────────────────
+// Free-form HTML rich text block (WYSIWYG field in jContent).
+//
+[ailp:richText] > jnt:content, ailpmix:component, jmix:editorialContent
+ - content (string, richtext) i18n

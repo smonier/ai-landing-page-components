@@ -1,0 +1,28 @@
+{
+  "name": "ailp:quote",
+  "description": "Quote — style variant selector",
+  "dynamic": false,
+  "fields": [
+    {
+      "name": "variant",
+      "selectorType": "RadioButton",
+      "selectorOptionsMap": {
+        "allowCustomEntry": "false"
+      },
+      "valueConstraints": [
+        {
+          "displayValue": "Block (left border)",
+          "value": { "type": "String", "value": "block" }
+        },
+        {
+          "displayValue": "Pull Quote (large)",
+          "value": { "type": "String", "value": "pull" }
+        },
+        {
+          "displayValue": "Centered",
+          "value": { "type": "String", "value": "centered" }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+.gridRow {
+  display: grid;
+  gap: 1.75rem;
+  width: 100%;
+  padding: 2.5rem 0;
+}
+
+.cell {
+  min-width: 0; /* prevent overflow in grid cells */
+}
+
+@media (max-width: 768px) {
+  .gridRow {
+    grid-template-columns: 1fr !important;
+  }
+}

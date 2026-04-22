@@ -1,0 +1,17 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<ailp = 'http://www.jahia.org/jahia/nt/ai-landing-page/1.0'>
+<ailpmix = 'http://www.jahia.org/jahia/mix/ai-landing-page/1.0'>
+
+//
+// ─── Testimonial ─────────────────────────────────────────────────────────────
+// A single testimonial card with a quote, author name, role, optional company,
+// and an optional author avatar image.
+//
+[ailp:testimonial] > jnt:content, ailpmix:component, jmix:editorialContent
+ - quote (string, richtext) i18n mandatory
+ - authorName (string) i18n mandatory
+ - authorRole (string) i18n
+ - authorCompany (string) i18n
+ - authorImage (weakreference, picker[type='image']) < 'jmix:image'
+ - authorImageAltText (string) i18n

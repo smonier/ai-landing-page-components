@@ -1,0 +1,32 @@
+{
+  "name": "ailp:gridRow",
+  "description": "Grid Row — column count selector",
+  "dynamic": false,
+  "fields": [
+    {
+      "name": "columns",
+      "selectorType": "Choicelist",
+      "selectorOptionsMap": {
+        "allowCustomEntry": "false"
+      },
+      "valueConstraints": [
+        {
+          "displayValue": "1 column",
+          "value": { "type": "Long", "value": "1" }
+        },
+        {
+          "displayValue": "2 columns",
+          "value": { "type": "Long", "value": "2" }
+        },
+        {
+          "displayValue": "3 columns",
+          "value": { "type": "Long", "value": "3" }
+        },
+        {
+          "displayValue": "4 columns",
+          "value": { "type": "Long", "value": "4" }
+        }
+      ]
+    }
+  ]
+}

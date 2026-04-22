@@ -1,0 +1,21 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<ailp = 'http://www.jahia.org/jahia/nt/ai-landing-page/1.0'>
+<ailpmix = 'http://www.jahia.org/jahia/mix/ai-landing-page/1.0'>
+
+//
+// ─── Card ────────────────────────────────────────────────────────────────────
+// Content card with a rich text body and a single call-to-action button
+// aligned to the right. Droppable as a standalone component or inside a
+// GridRow.
+//
+[ailp:card] > jnt:content, ailpmix:component, jmix:editorialContent
+ orderable
+ - title (string) i18n
+ - content (string, richtext) i18n
+ - ctaLabel (string) i18n
+ - ctaUrl (string) i18n
+ - ctaTarget (string) = '_self' autocreated
+   < '_self','_blank','_parent','_top'
+ - ctaVariant (string) = 'primary' autocreated
+   < 'primary','secondary','ghost'

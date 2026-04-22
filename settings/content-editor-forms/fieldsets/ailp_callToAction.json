@@ -1,0 +1,53 @@
+{
+  "name": "ailp:callToAction",
+  "description": "Call To Action — target and style selectors",
+  "dynamic": false,
+  "fields": [
+    {
+      "name": "target",
+      "selectorType": "Choicelist",
+      "selectorOptionsMap": {
+        "allowCustomEntry": "false"
+      },
+      "valueConstraints": [
+        {
+          "displayValue": "Same tab",
+          "value": { "type": "String", "value": "_self" }
+        },
+        {
+          "displayValue": "New tab",
+          "value": { "type": "String", "value": "_blank" }
+        },
+        {
+          "displayValue": "Parent frame",
+          "value": { "type": "String", "value": "_parent" }
+        },
+        {
+          "displayValue": "Top frame",
+          "value": { "type": "String", "value": "_top" }
+        }
+      ]
+    },
+    {
+      "name": "styleVariant",
+      "selectorType": "RadioButton",
+      "selectorOptionsMap": {
+        "allowCustomEntry": "false"
+      },
+      "valueConstraints": [
+        {
+          "displayValue": "Primary",
+          "value": { "type": "String", "value": "primary" }
+        },
+        {
+          "displayValue": "Secondary",
+          "value": { "type": "String", "value": "secondary" }
+        },
+        {
+          "displayValue": "Ghost",
+          "value": { "type": "String", "value": "ghost" }
+        }
+      ]
+    }
+  ]
+}

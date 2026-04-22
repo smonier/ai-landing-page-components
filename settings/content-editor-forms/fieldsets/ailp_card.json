@@ -1,0 +1,53 @@
+{
+  "name": "ailp:card",
+  "description": "Card — CTA target and button style selectors",
+  "dynamic": false,
+  "fields": [
+    {
+      "name": "ctaTarget",
+      "selectorType": "Choicelist",
+      "selectorOptionsMap": {
+        "allowCustomEntry": "false"
+      },
+      "valueConstraints": [
+        {
+          "displayValue": "Same tab",
+          "value": { "type": "String", "value": "_self" }
+        },
+        {
+          "displayValue": "New tab",
+          "value": { "type": "String", "value": "_blank" }
+        },
+        {
+          "displayValue": "Parent frame",
+          "value": { "type": "String", "value": "_parent" }
+        },
+        {
+          "displayValue": "Top frame",
+          "value": { "type": "String", "value": "_top" }
+        }
+      ]
+    },
+    {
+      "name": "ctaVariant",
+      "selectorType": "RadioButton",
+      "selectorOptionsMap": {
+        "allowCustomEntry": "false"
+      },
+      "valueConstraints": [
+        {
+          "displayValue": "Primary",
+          "value": { "type": "String", "value": "primary" }
+        },
+        {
+          "displayValue": "Secondary",
+          "value": { "type": "String", "value": "secondary" }
+        },
+        {
+          "displayValue": "Ghost",
+          "value": { "type": "String", "value": "ghost" }
+        }
+      ]
+    }
+  ]
+}
