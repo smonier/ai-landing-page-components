@@ -23,17 +23,6 @@
     },
     "card": {
       "empty": "No card content"
-    },
-    "landingPageClassic": {
-      "heroAreaLabel": "Hero",
-      "sectionsAreaLabel": "Page Sections",
-      "ctaBannerAreaLabel": "CTA Banner"
-    },
-    "landingPageSplit": {
-      "heroContentAreaLabel": "Hero Content",
-      "heroSideAreaLabel": "Hero Side Panel",
-      "bodyContentAreaLabel": "Body Content",
-      "ctaBannerAreaLabel": "CTA Banner"
     }
   }
 }

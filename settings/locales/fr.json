@@ -23,17 +23,6 @@
     },
     "card": {
       "empty": "Aucun contenu de carte"
-    },
-    "landingPageClassic": {
-      "heroAreaLabel": "Hero",
-      "sectionsAreaLabel": "Sections de la page",
-      "ctaBannerAreaLabel": "Bandeau CTA"
-    },
-    "landingPageSplit": {
-      "heroContentAreaLabel": "Contenu héro",
-      "heroSideAreaLabel": "Panneau latéral héro",
-      "bodyContentAreaLabel": "Contenu principal",
-      "ctaBannerAreaLabel": "Bandeau CTA"
     }
   }
 }

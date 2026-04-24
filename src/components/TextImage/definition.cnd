@@ -15,6 +15,5 @@
  - text (string, richtext) i18n
  - image (weakreference, picker[type='image']) < 'jmix:image'
  - imageAltText (string) i18n
- - imagePosition (string) = 'right' autocreated
-   < 'left','right'
+ - imagePosition (string, choicelist[resourceBundle]) < 'left','right'
  + * (ailp:callToAction) = ailp:callToAction
